@@ -1,0 +1,29 @@
+@"
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Private SSH keys
+terra-key
+terra-key.pem
+*.pem
+id_rsa
+id_ed25519
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build files
+node_modules/
+dist/
+build/
+"@ | Set-Content .gitignore
